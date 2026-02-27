@@ -74,6 +74,11 @@
     "test": "npx jest",
     "test:watch": "npx jest --watch",
     "stylelint": "npx stylelint **/*.scss",
-    "stylelint:fix": "npx stylelint --fix **/*.scss"
+    "stylelint:fix": "npx stylelint --fix **/*.scss",
+    "tokens:normalize": "node scripts/normalize-tokens.js",
+    "styles:generate": "node scripts/generate-bc-styles.js",
+    "styles:validate": "node scripts/validate-styles.js",
+    "styles:apply": "node scripts/apply-config-patch.js",
+    "tokens:import:figma": "node scripts/import-figma-tokens.js"
   }
 }

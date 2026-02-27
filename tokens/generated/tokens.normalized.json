@@ -1,0 +1,33 @@
+{
+  "color": {
+    "primary": {
+      "500": "#2563EB",
+      "600": "#1D4ED8"
+    },
+    "secondary": {
+      "500": "#00B3FF",
+      "600": "#6D28D9"
+    },
+    "neutral": {
+      "0": "#FFFFFF",
+      "100": "#F3F4F6",
+      "700": "#374151",
+      "900": "#111827"
+    },
+    "semantic": {
+      "success": "#00C853",
+      "warning": "#D97706",
+      "error": "#DC2626",
+      "info": "#0284C7"
+    }
+  },
+  "layout": {
+    "container": {
+      "maxWidth": "1200px"
+    }
+  },
+  "radius": {
+    "button": "4px",
+    "input": "4px"
+  }
+}
