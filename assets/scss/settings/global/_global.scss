@@ -30,6 +30,9 @@
 // Overlays
 @import "overlay/overlay";
 
+// AI Generated Tokens (created by scripts/generate-bc-styles.js)
+@import "ai-generated-tokens";
+
 // Set these to true so that Foundation styles are exposed from Citadel
 $include-html-classes: false !default;
 $include-print-styles: false !default;

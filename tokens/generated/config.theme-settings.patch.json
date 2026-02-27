@@ -1,0 +1,4 @@
+{
+  "deprecated": true,
+  "message": "Use tokens/generated/config.settings.patch.json (BigCommerce settings-based patch)."
+}

@@ -1,0 +1,15 @@
+{
+  "settings": {
+    "color-primary": "#2563EB",
+    "color-primaryDark": "#1D4ED8",
+    "color-secondary": "#00B3FF",
+    "color-secondaryDark": "#6D28D9",
+    "color-textBase": "#111827",
+    "color-textSecondary": "#374151",
+    "color-white": "#FFFFFF",
+    "color-success": "#00C853",
+    "color-warning": "#D97706",
+    "color-error": "#DC2626",
+    "color-info": "#0284C7"
+  }
+}
